@@ -1,6 +1,6 @@
 This is the wiki for the FAST AND FURIOUS IMAGE FILE TAGGER.
 
-![](http://dasparadoxon.de/dp_fastAndFuriousImageTagger_8.jpg)
+![](http://dasparadoxon.de/fastAndFuriousFileTagger_Screenshot_290319_1.jpg)
 
 # How it works
 
